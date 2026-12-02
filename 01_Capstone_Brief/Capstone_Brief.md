@@ -6,7 +6,7 @@ Build one real system for one of the six problems, release a thin working pilot 
 
 For A/B use the reference RAG-and-agent application for shared components where relevant. The supplied reference is an IT helpdesk, not a complete implementation of any six options.
 
-How to build it: the [Capstone build guide](Capstone_Build_Guide.pdf) walks through the starter, its architecture, connecting your test pack and running the improvement loop.
+How to build it: the [Capstone build guide](https://drive.google.com/file/d/1qAIGwJ6DEjxRh-0CJoJKAmncjdCkIDJb/view) walks through the starter, its architecture, connecting your test pack and running the improvement loop.
 
 Starter code, test packs and templates: [github.com/ss25-web/GenAI-Capstone](https://github.com/ss25-web/GenAI-Capstone)
 
@@ -34,7 +34,7 @@ The following targets are proposed course targets, to be confirmed before releas
 | Security | Deterministic injection filter, output schema validation and red-team tests. |
 | Observability | Langfuse traces for consented requests; latency, token/cost evidence and feedback linked to trace; mark missing ratings pending. |
 | Evaluation | 20 cases week 1; ≥30 week 4; deterministic checks, written LLM judge rubric, retrieval/tool metrics. |
-How the starter implements each component: [build guide, page 3](Capstone_Build_Guide.pdf).
+How the starter implements each component: [build guide, page 3](https://drive.google.com/file/d/1qAIGwJ6DEjxRh-0CJoJKAmncjdCkIDJb/view).
 
 A/B use the shared reference application as the integration target where appropriate. A's server is read-only by default; demonstrate the controlled write in a sandbox, not on customer data. Offline mode is for setup and reproducible testing; the final submission should show the hosted model where applicable. 
 
