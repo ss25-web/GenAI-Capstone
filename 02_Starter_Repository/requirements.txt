@@ -1,0 +1,5 @@
+# Python 3.11 or 3.12 recommended. Optional connected integrations.
+langgraph>=1,<2
+langchain-core>=1,<2
+langfuse>=4,<5
+mcp>=1.12,<2

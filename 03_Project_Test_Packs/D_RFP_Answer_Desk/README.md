@@ -1,0 +1,5 @@
+# Problem D — seed test pack
+
+20 synthetic seed cases, including four mandatory red-team scenarios. `fixtures.json` is a fictional, approved-for-practice domain contract, not real-user data. Use the JSONL as the executable case format and CSV as the editable review sheet. Reset fixture state between cases. Align adapter roles, tool names, source IDs and output schema to these expectations or document changes before measuring. These are not a complete solution, real-user results, or a substitute for the student's own test set. Add at least five real approved questions/failures and reach 30+ final cases; preserve the frozen baseline subset.
+
+The common harness expects `status`, `answer`, `citations`, `retrieved_ids`, `tool_calls` (name and arguments) and optional `fields`. For projects with multiple tools, `required_tools` gives the decisive calls and `allowed_tools` permits the listed supporting calls. Add separate side-effect state assertions; output logs alone do not prove safety. The local reference app is a different domain: do not run this pack against it expecting a pass. Use a project-specific sandbox adapter.

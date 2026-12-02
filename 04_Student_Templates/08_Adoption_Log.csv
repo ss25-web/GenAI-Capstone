@@ -1,0 +1,1 @@
+date,pseudonymous_user_id,consent_status,real_task_id,task_description_redacted,success,human_escalated,handling_seconds,first_response_seconds,feedback,trace_id,failure_id,fix_id,notes
