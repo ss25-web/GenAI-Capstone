@@ -8,6 +8,8 @@ For A/B use the reference RAG-and-agent application for shared components where 
 
 How to build it: the [Capstone build guide](Capstone_Build_Guide.pdf) walks through the starter, its architecture, connecting your test pack and running the improvement loop.
 
+Starter code, test packs and templates: [github.com/ss25-web/GenAI-Capstone](https://github.com/ss25-web/GenAI-Capstone)
+
 ## 2. Pick one problem
 The following targets are proposed course targets, to be confirmed before release. All examples in this package are synthetic training fixtures. Students must validate against approved real tasks and measure their own baselines.
 
